@@ -98,6 +98,17 @@ The repository contains sample images for demonstration and testing purposes.
 
 ---
 
+## Screenshots
+
+### Main Application Interface
+![Main Interface](screenshots/main-screen.png)
+
+### Dataset Preprocessing
+![Preprocessing](screenshots/preprocessing.png)
+
+### Model Performance Results
+![Results](screenshots/results-table.png)
+
 ## Future Improvements
 
 * Improved dataset size and diversity
